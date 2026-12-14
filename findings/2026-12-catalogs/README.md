@@ -58,7 +58,7 @@ Five tools in three servers, out of 889 hinted tools:
 | kyverno | `list_contexts` | `readOnlyHint=false`, `destructiveHint=true` | HINT003 |
 | dolt | `remove_dolt_remote` | `readOnlyHint=false`, `destructiveHint=false` | HINT004 |
 
-The three Terraform rows were checked against the server's source at [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) commit `90ec6aa2e64cd70cc1d81b482deb060be8f97fa2`. `list_workspace_policy_sets` sets only the read-only hint, and the two other tools set no hints, so the SDK's defaults fill in the rest. The neighbouring `list_workspaces` sets read-only true and destructive false. The kyverno and dolt rows are flagged from the catalog data only and were not checked against source.
+The three Terraform rows were traced to the server's source at [hashicorp/terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server). The catalog pins image `1.4.1`. At the `v1.4.1` tag, the `pkg/tools/tfe` definition of `list_workspace_policy_sets` sets only the read-only hint, and those of the two other tools set no hints, so that SDK's defaults fill in the rest. On `main` at commit `90ec6aa2e64cd70cc1d81b482deb060be8f97fa2`, the default server implementation (`pkg/mcp-official`) declares all three read-only and non-destructive. So this is already corrected upstream and should clear once the catalog pins a newer release; nothing was reported. The kyverno and dolt rows are flagged from the catalog data only and were not checked against source.
 
 HINT003 and HINT004 are name-based and conservative. They are a list for a person to review, not a verdict.
 
