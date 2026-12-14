@@ -1,0 +1,24 @@
+{
+  "name": "io.example/gamma",
+  "repository": {
+    "url": "https://example.com/gamma"
+  },
+  "packages": [
+    {
+      "identifier": "example/gamma:1.0.0"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.example": {
+        "example/gamma:1.0.0": {
+          "permissions": {
+            "network": {
+              "outbound": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

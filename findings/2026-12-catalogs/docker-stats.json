@@ -1,0 +1,24 @@
+{
+  "entries": 327,
+  "by_kind": {
+    "package": 250,
+    "remote": 77
+  },
+  "package_network": {
+    "allow_all": 0,
+    "allowlist": 3,
+    "disabled": 3,
+    "no_hosts": 0,
+    "undeclared": 244
+  },
+  "packages_with_volumes": 25,
+  "entries_with_tool_data": 0,
+  "tools": 0,
+  "tools_with_hints": 0,
+  "tools_without_hints": 0,
+  "entries_by_hint_coverage": {},
+  "hint_values": {},
+  "findings_by_rule": {
+    "NET002": 244
+  }
+}

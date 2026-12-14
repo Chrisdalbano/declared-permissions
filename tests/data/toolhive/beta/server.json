@@ -1,0 +1,40 @@
+{
+  "name": "io.example/beta",
+  "repository": {
+    "url": "https://example.com/beta"
+  },
+  "packages": [
+    {
+      "identifier": "example/beta:1.0.0"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.example": {
+        "example/beta:1.0.0": {
+          "permissions": {
+            "network": {
+              "outbound": {
+                "allow_host": [
+                  "api.example.com"
+                ],
+                "allow_port": [
+                  443
+                ]
+              }
+            }
+          },
+          "tool_definitions": [
+            {
+              "name": "get_thing",
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

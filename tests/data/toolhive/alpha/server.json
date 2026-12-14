@@ -1,0 +1,61 @@
+{
+  "name": "io.example/alpha",
+  "repository": {
+    "url": "https://example.com/alpha"
+  },
+  "packages": [
+    {
+      "identifier": "example/alpha:1.0.0"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.example": {
+        "example/alpha:1.0.0": {
+          "permissions": {
+            "network": {
+              "outbound": {
+                "insecure_allow_all": true
+              }
+            }
+          },
+          "tool_definitions": [
+            {
+              "name": "list_things",
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": true
+              }
+            },
+            {
+              "name": "list_items",
+              "annotations": {
+                "readOnlyHint": false,
+                "destructiveHint": true
+              }
+            },
+            {
+              "name": "delete_thing",
+              "annotations": {
+                "readOnlyHint": false,
+                "destructiveHint": false
+              }
+            },
+            {
+              "name": "make_thing",
+              "annotations": {}
+            },
+            {
+              "name": "get_thing",
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "title": "Get"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

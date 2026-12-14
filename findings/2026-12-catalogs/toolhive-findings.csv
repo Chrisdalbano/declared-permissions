@@ -1,0 +1,305 @@
+rule,severity,entry,tool,message
+HINT001,review,adb-mysql-mcp-server,execute_sql,Tool publishes no behaviour hints
+NET001,error,adb-mysql-mcp-server,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,apollo-mcp-server,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,astra-db-mcp,AlterTable,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,BulkCreateRecords,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,BulkDeleteRecords,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,BulkUpdateRecords,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,CreateCollection,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,CreateKeyspace,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,CreateRecord,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,CreateTable,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,CreateTableIndex,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,CreateTableVectorIndex,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,DeleteCollection,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,DeleteRecord,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,DeleteTableRow,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,DropKeyspace,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,DropTable,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,EstimateDocumentCount,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,FindAndRerank,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,FindDistinctValues,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,FindRecord,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,FindWithFilter,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,FindWithVector,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,FindWithVectorize,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,GetCollectionInfo,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,GetCollections,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,GetCurrentKeyspace,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,GetDatabaseInfo,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,GetRecord,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,HelpAddToClient,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,HybridSearch,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,InsertTableRow,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,ListEmbeddingProviders,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,ListKeyspaces,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,ListRecords,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,ListRerankingProviders,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,ListTables,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,OpenBrowser,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,QueryTable,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,UpdateCollection,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,UpdateRecord,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,UpdateTableRow,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,UseKeyspace,Tool publishes no behaviour hints
+HINT001,review,astra-db-mcp,VectorSearch,Tool publishes no behaviour hints
+NET001,error,astra-db-mcp,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,aws-documentation,read_documentation,Tool publishes no behaviour hints
+HINT001,review,aws-documentation,read_sections,Tool publishes no behaviour hints
+HINT001,review,aws-documentation,recommend,Tool publishes no behaviour hints
+HINT001,review,aws-documentation,search_documentation,Tool publishes no behaviour hints
+HINT001,review,aws-documentation,search_table,Tool publishes no behaviour hints
+HINT001,review,browserbase-remote,act,Tool publishes no behaviour hints
+HINT001,review,browserbase-remote,end,Tool publishes no behaviour hints
+HINT001,review,browserbase-remote,extract,Tool publishes no behaviour hints
+HINT001,review,browserbase-remote,navigate,Tool publishes no behaviour hints
+HINT001,review,browserbase-remote,observe,Tool publishes no behaviour hints
+HINT001,review,browserbase-remote,start,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_add_documents,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_create_collection,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_delete_collection,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_delete_documents,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_fork_collection,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_get_collection_count,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_get_collection_info,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_get_documents,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_list_collections,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_modify_collection,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_peek_collection,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_query_documents,Tool publishes no behaviour hints
+HINT001,review,chroma-mcp,chroma_update_documents,Tool publishes no behaviour hints
+NET001,error,chroma-mcp,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,chrome-devtools-mcp,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,cloud-run,create_project,Tool publishes no behaviour hints
+HINT001,review,cloud-run,deploy_container_image,Tool publishes no behaviour hints
+HINT001,review,cloud-run,deploy_file_contents,Tool publishes no behaviour hints
+HINT001,review,cloud-run,deploy_local_folder,Tool publishes no behaviour hints
+HINT001,review,cloud-run,get_service,Tool publishes no behaviour hints
+HINT001,review,cloud-run,get_service_log,Tool publishes no behaviour hints
+HINT001,review,cloud-run,list_projects,Tool publishes no behaviour hints
+HINT001,review,cloud-run,list_services,Tool publishes no behaviour hints
+NET001,error,database-toolbox,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT004,review,dolt,remove_dolt_remote,"Remove-style tool name, but declared read-only or non-destructive: readOnlyHint=false, destructiveHint=false"
+NET001,error,elasticsearch,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,everything,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,excalidraw-remote,export_to_excalidraw,Tool publishes no behaviour hints
+HINT001,review,excalidraw-remote,read_checkpoint,Tool publishes no behaviour hints
+HINT001,review,excalidraw-remote,save_checkpoint,Tool publishes no behaviour hints
+NET001,error,fetch,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,grafana,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,heroku,create_addon,Tool publishes no behaviour hints
+HINT001,review,heroku,create_app,Tool publishes no behaviour hints
+HINT001,review,heroku,deploy_one_off_dyno,Tool publishes no behaviour hints
+HINT001,review,heroku,deploy_to_heroku,Tool publishes no behaviour hints
+HINT001,review,heroku,get_addon_info,Tool publishes no behaviour hints
+HINT001,review,heroku,get_app_info,Tool publishes no behaviour hints
+HINT001,review,heroku,get_app_logs,Tool publishes no behaviour hints
+HINT001,review,heroku,list_addon_plans,Tool publishes no behaviour hints
+HINT001,review,heroku,list_addon_services,Tool publishes no behaviour hints
+HINT001,review,heroku,list_addons,Tool publishes no behaviour hints
+HINT001,review,heroku,list_apps,Tool publishes no behaviour hints
+HINT001,review,heroku,list_private_spaces,Tool publishes no behaviour hints
+HINT001,review,heroku,list_teams,Tool publishes no behaviour hints
+HINT001,review,heroku,maintenance_off,Tool publishes no behaviour hints
+HINT001,review,heroku,maintenance_on,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_backups,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_credentials,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_info,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_kill,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_locks,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_maintenance,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_outliers,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_ps,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_psql,Tool publishes no behaviour hints
+HINT001,review,heroku,pg_upgrade,Tool publishes no behaviour hints
+HINT001,review,heroku,pipelines_create,Tool publishes no behaviour hints
+HINT001,review,heroku,pipelines_info,Tool publishes no behaviour hints
+HINT001,review,heroku,pipelines_list,Tool publishes no behaviour hints
+HINT001,review,heroku,pipelines_promote,Tool publishes no behaviour hints
+HINT001,review,heroku,ps_list,Tool publishes no behaviour hints
+HINT001,review,heroku,ps_restart,Tool publishes no behaviour hints
+HINT001,review,heroku,ps_scale,Tool publishes no behaviour hints
+HINT001,review,heroku,rename_app,Tool publishes no behaviour hints
+NET001,error,k8s,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT003,review,kyverno,list_contexts,"Read-style tool name, but declared destructive and not read-only: readOnlyHint=false, destructiveHint=true"
+NET001,error,kyverno,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,launchdarkly,create-ai-config,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,create-ai-config-variation,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,create-experiment,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,create-experiment-iteration,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,create-feature-flag,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,create-metric,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,delete-ai-config,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,delete-ai-config-variation,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,delete-feature-flag,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-ai-config,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-ai-config-targeting,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-ai-config-variation,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-audit-log-entries,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-code-references,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-environments,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-experiment,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-feature-flag,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-flag-status-across-environments,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,get-metric,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,list-ai-configs,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,list-experiments,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,list-experiments-any-environment,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,list-feature-flags,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,list-metrics,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,update-ai-config,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,update-ai-config-targeting,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,update-ai-config-variation,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,update-experiment,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,update-feature-flag,Tool publishes no behaviour hints
+HINT001,review,launchdarkly,update-metric,Tool publishes no behaviour hints
+NET001,error,mcp-clickhouse,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,mcp-redfish,get_resource_data,Tool publishes no behaviour hints
+HINT001,review,mcp-redfish,list_discovered_servers,Tool publishes no behaviour hints
+HINT001,review,mcp-redfish,list_servers,Tool publishes no behaviour hints
+NET001,error,mcp-redfish,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,mongodb,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,oci-registry,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,phoenix,add-dataset-examples,Tool publishes no behaviour hints
+HINT001,review,phoenix,add-prompt-version-tag,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-dataset,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-dataset-examples,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-dataset-experiments,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-experiment-by-id,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-latest-prompt,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-project,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-prompt,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-prompt-by-identifier,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-prompt-version,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-prompt-version-by-tag,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-session,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-span-annotations,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-spans,Tool publishes no behaviour hints
+HINT001,review,phoenix,get-trace,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-annotation-configs,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-datasets,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-experiments-for-dataset,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-projects,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-prompt-version-tags,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-prompt-versions,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-prompts,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-sessions,Tool publishes no behaviour hints
+HINT001,review,phoenix,list-traces,Tool publishes no behaviour hints
+HINT001,review,phoenix,phoenix-support,Tool publishes no behaviour hints
+HINT001,review,phoenix,upsert-prompt,Tool publishes no behaviour hints
+NET001,error,phoenix,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,playwright,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,plotting,generate_plot,Tool publishes no behaviour hints
+NET002,review,redhat-linux,,A locally run server declares no network confinement: no host allowlist and network not disabled
+HINT001,review,redis,client_list,Tool publishes no behaviour hints
+HINT001,review,redis,create_vector_index_hash,Tool publishes no behaviour hints
+HINT001,review,redis,dbsize,Tool publishes no behaviour hints
+HINT001,review,redis,delete,Tool publishes no behaviour hints
+HINT001,review,redis,expire,Tool publishes no behaviour hints
+HINT001,review,redis,get,Tool publishes no behaviour hints
+HINT001,review,redis,get_index_info,Tool publishes no behaviour hints
+HINT001,review,redis,get_indexed_keys_number,Tool publishes no behaviour hints
+HINT001,review,redis,get_indexes,Tool publishes no behaviour hints
+HINT001,review,redis,get_vector_from_hash,Tool publishes no behaviour hints
+HINT001,review,redis,hdel,Tool publishes no behaviour hints
+HINT001,review,redis,hexists,Tool publishes no behaviour hints
+HINT001,review,redis,hget,Tool publishes no behaviour hints
+HINT001,review,redis,hgetall,Tool publishes no behaviour hints
+HINT001,review,redis,hset,Tool publishes no behaviour hints
+HINT001,review,redis,hybrid_search,Tool publishes no behaviour hints
+HINT001,review,redis,info,Tool publishes no behaviour hints
+HINT001,review,redis,json_del,Tool publishes no behaviour hints
+HINT001,review,redis,json_get,Tool publishes no behaviour hints
+HINT001,review,redis,json_set,Tool publishes no behaviour hints
+HINT001,review,redis,llen,Tool publishes no behaviour hints
+HINT001,review,redis,lpop,Tool publishes no behaviour hints
+HINT001,review,redis,lpush,Tool publishes no behaviour hints
+HINT001,review,redis,lrange,Tool publishes no behaviour hints
+HINT001,review,redis,lrem,Tool publishes no behaviour hints
+HINT001,review,redis,psubscribe,Tool publishes no behaviour hints
+HINT001,review,redis,publish,Tool publishes no behaviour hints
+HINT001,review,redis,read_messages,Tool publishes no behaviour hints
+HINT001,review,redis,rename,Tool publishes no behaviour hints
+HINT001,review,redis,rpop,Tool publishes no behaviour hints
+HINT001,review,redis,rpush,Tool publishes no behaviour hints
+HINT001,review,redis,sadd,Tool publishes no behaviour hints
+HINT001,review,redis,scan_all_keys,Tool publishes no behaviour hints
+HINT001,review,redis,scan_keys,Tool publishes no behaviour hints
+HINT001,review,redis,search_redis_documents,Tool publishes no behaviour hints
+HINT001,review,redis,set,Tool publishes no behaviour hints
+HINT001,review,redis,set_vector_in_hash,Tool publishes no behaviour hints
+HINT001,review,redis,smembers,Tool publishes no behaviour hints
+HINT001,review,redis,srem,Tool publishes no behaviour hints
+HINT001,review,redis,subscribe,Tool publishes no behaviour hints
+HINT001,review,redis,type,Tool publishes no behaviour hints
+HINT001,review,redis,unsubscribe,Tool publishes no behaviour hints
+HINT001,review,redis,vector_search_hash,Tool publishes no behaviour hints
+HINT001,review,redis,xack,Tool publishes no behaviour hints
+HINT001,review,redis,xadd,Tool publishes no behaviour hints
+HINT001,review,redis,xdel,Tool publishes no behaviour hints
+HINT001,review,redis,xgroup_create,Tool publishes no behaviour hints
+HINT001,review,redis,xgroup_destroy,Tool publishes no behaviour hints
+HINT001,review,redis,xrange,Tool publishes no behaviour hints
+HINT001,review,redis,xreadgroup,Tool publishes no behaviour hints
+HINT001,review,redis,zadd,Tool publishes no behaviour hints
+HINT001,review,redis,zrange,Tool publishes no behaviour hints
+HINT001,review,redis,zrem,Tool publishes no behaviour hints
+NET001,error,redis,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,semgrep,get_abstract_syntax_tree,Tool publishes no behaviour hints
+HINT001,review,semgrep,get_supported_languages,Tool publishes no behaviour hints
+HINT001,review,semgrep,semgrep_findings,Tool publishes no behaviour hints
+HINT001,review,semgrep,semgrep_rule_schema,Tool publishes no behaviour hints
+HINT001,review,semgrep,semgrep_scan,Tool publishes no behaviour hints
+HINT001,review,semgrep,semgrep_scan_supply_chain,Tool publishes no behaviour hints
+HINT001,review,semgrep,semgrep_scan_with_custom_rule,Tool publishes no behaviour hints
+NET001,error,snyk,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+NET001,error,sonarqube,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,suse-multi-linux-manager,check_all_systems_for_updates,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,find_systems_by_ip,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,find_systems_by_name,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,get_system_details,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,get_system_event_details,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,get_system_event_history,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,get_system_updates,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,get_unscheduled_errata,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,list_activation_keys,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,list_all_scheduled_actions,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,list_group_systems,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,list_system_groups,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,list_systems,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,list_systems_needing_reboot,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,list_systems_needing_update_for_cve,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,query_system_updates,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,summarize_fleet_updates,Tool publishes no behaviour hints
+HINT001,review,suse-multi-linux-manager,summarize_system_updates,Tool publishes no behaviour hints
+NET001,error,suse-multi-linux-manager,,Outbound network access is declared as unrestricted: insecure_allow_all is true
+HINT001,review,tavily-mcp,tavily_crawl,Tool publishes no behaviour hints
+HINT001,review,tavily-mcp,tavily_extract,Tool publishes no behaviour hints
+HINT001,review,tavily-mcp,tavily_map,Tool publishes no behaviour hints
+HINT001,review,tavily-mcp,tavily_research,Tool publishes no behaviour hints
+HINT001,review,tavily-mcp,tavily_search,Tool publishes no behaviour hints
+HINT002,error,terraform,list_workspace_policy_sets,Tool is declared both read-only and destructive: readOnlyHint and destructiveHint are both true
+HINT003,review,terraform,list_variable_sets,"Read-style tool name, but declared destructive and not read-only: readOnlyHint=false, destructiveHint=true"
+HINT003,review,terraform,list_workspace_variables,"Read-style tool name, but declared destructive and not read-only: readOnlyHint=false, destructiveHint=true"
+HINT001,review,toolhive-doc-mcp-remote,get_chunk,Tool publishes no behaviour hints
+HINT001,review,toolhive-doc-mcp-remote,query_docs,Tool publishes no behaviour hints
+HINT001,review,uyuni,check_all_systems_for_updates,Tool publishes no behaviour hints
+HINT001,review,uyuni,find_systems_by_ip,Tool publishes no behaviour hints
+HINT001,review,uyuni,find_systems_by_name,Tool publishes no behaviour hints
+HINT001,review,uyuni,get_system_details,Tool publishes no behaviour hints
+HINT001,review,uyuni,get_system_event_details,Tool publishes no behaviour hints
+HINT001,review,uyuni,get_system_event_history,Tool publishes no behaviour hints
+HINT001,review,uyuni,get_system_updates,Tool publishes no behaviour hints
+HINT001,review,uyuni,get_unscheduled_errata,Tool publishes no behaviour hints
+HINT001,review,uyuni,list_activation_keys,Tool publishes no behaviour hints
+HINT001,review,uyuni,list_all_scheduled_actions,Tool publishes no behaviour hints
+HINT001,review,uyuni,list_group_systems,Tool publishes no behaviour hints
+HINT001,review,uyuni,list_system_groups,Tool publishes no behaviour hints
+HINT001,review,uyuni,list_systems,Tool publishes no behaviour hints
+HINT001,review,uyuni,list_systems_needing_reboot,Tool publishes no behaviour hints
+HINT001,review,uyuni,list_systems_needing_update_for_cve,Tool publishes no behaviour hints
+HINT001,review,uyuni,query_system_updates,Tool publishes no behaviour hints
+HINT001,review,uyuni,summarize_fleet_updates,Tool publishes no behaviour hints
+HINT001,review,uyuni,summarize_system_updates,Tool publishes no behaviour hints
+NET001,error,uyuni,,Outbound network access is declared as unrestricted: insecure_allow_all is true

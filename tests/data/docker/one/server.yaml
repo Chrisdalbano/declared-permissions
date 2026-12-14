@@ -1,0 +1,8 @@
+name: one
+image: mcp/one
+type: server
+source:
+  project: https://example.com/one
+run:
+  allowHosts:
+    - api.example.com:443

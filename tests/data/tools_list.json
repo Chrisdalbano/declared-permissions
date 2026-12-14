@@ -1,0 +1,13 @@
+{
+  "tools": [
+    {
+      "name": "read_file",
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "write_file"
+    }
+  ]
+}

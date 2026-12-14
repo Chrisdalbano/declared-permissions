@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "declperm"
+version = "0.1.0"
+description = "Check what agent tool integrations declare about their own permissions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Christian D'Albano" }]
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6"]
+
+[project.scripts]
+declperm = "declperm.cli:main"
+
+[tool.setuptools]
+packages = ["declperm"]

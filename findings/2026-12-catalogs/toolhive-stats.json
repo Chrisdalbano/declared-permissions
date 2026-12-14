@@ -1,0 +1,42 @@
+{
+  "entries": 108,
+  "by_kind": {
+    "package": 59,
+    "remote": 49
+  },
+  "package_network": {
+    "allow_all": 23,
+    "allowlist": 27,
+    "disabled": 0,
+    "no_hosts": 8,
+    "undeclared": 1
+  },
+  "packages_with_volumes": 0,
+  "entries_with_tool_data": 62,
+  "tools": 1164,
+  "tools_with_hints": 889,
+  "tools_without_hints": 275,
+  "entries_by_hint_coverage": {
+    "some tools hinted": 2,
+    "no tools hinted": 16,
+    "all tools hinted": 44
+  },
+  "hint_values": {
+    "destructiveHint=false": 474,
+    "destructiveHint=true": 128,
+    "idempotentHint=false": 607,
+    "idempotentHint=true": 259,
+    "openWorldHint=false": 273,
+    "openWorldHint=true": 285,
+    "readOnlyHint=false": 359,
+    "readOnlyHint=true": 530
+  },
+  "findings_by_rule": {
+    "HINT001": 275,
+    "HINT002": 1,
+    "HINT003": 3,
+    "HINT004": 1,
+    "NET001": 23,
+    "NET002": 1
+  }
+}

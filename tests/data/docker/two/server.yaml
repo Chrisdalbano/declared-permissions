@@ -1,0 +1,7 @@
+name: two
+image: mcp/two
+type: server
+run:
+  disableNetwork: true
+  volumes:
+    - '{{two.path}}:/data'
