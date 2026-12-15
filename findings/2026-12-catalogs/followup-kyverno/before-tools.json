@@ -1,0 +1,125 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "tools": [
+      {
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "Scan the cluster resources for policy violations with provided policies or default policy sets. Use \"all\" to scan all namespaces. If no namespace is provided i.e. \"\", the policies will be applied to the default namespace.",
+        "inputSchema": {
+          "properties": {
+            "gitBranch": {
+              "description": "Git branch to apply policies from (default: main)",
+              "type": "string"
+            },
+            "namespace": {
+              "description": "Namespace to apply policies to (default: default)",
+              "type": "string"
+            },
+            "namespace_exclude": {
+              "description": "Namespace to exclude from applying policies to (default: kube-system, kyverno)",
+              "type": "string"
+            },
+            "policySets": {
+              "description": "Policy set key: pod-security, rbac-best-practices, kubernetes-best-practices, all (default: all).",
+              "type": "string"
+            }
+          },
+          "required": [],
+          "type": "object"
+        },
+        "name": "apply_policies"
+      },
+      {
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "Get Kyverno documentation for installation and troubleshooting",
+        "inputSchema": {
+          "properties": {
+            "topic": {
+              "description": "Topic of documentation to get between installation and troubleshooting Kyverno environment",
+              "type": "string"
+            }
+          },
+          "required": [
+            "topic"
+          ],
+          "type": "object"
+        },
+        "name": "help"
+      },
+      {
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "List all available Kubernetes contexts",
+        "inputSchema": {
+          "properties": {},
+          "required": [],
+          "type": "object"
+        },
+        "name": "list_contexts"
+      },
+      {
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "This tool is used when Kyverno is installed in the cluster. It returns all non-passing Kyverno PolicyReport results for a workload.",
+        "inputSchema": {
+          "properties": {
+            "namespace": {
+              "default": "default",
+              "description": "Namespace to query (default: default, use \"all\" for all namespaces)",
+              "type": "string"
+            },
+            "namespace_exclude": {
+              "default": "kube-system,kyverno",
+              "description": "Comma-separated namespaces to exclude when namespace=\"all\" (default: kube-system,kyverno)",
+              "type": "string"
+            }
+          },
+          "required": [],
+          "type": "object"
+        },
+        "name": "show_violations"
+      },
+      {
+        "annotations": {
+          "readOnlyHint": false,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": true
+        },
+        "description": "Switch to a different Kubernetes context. If no context is provided, the default context will be used.",
+        "inputSchema": {
+          "properties": {
+            "context": {
+              "description": "Name of the context to switch to",
+              "type": "string"
+            }
+          },
+          "required": [
+            "context"
+          ],
+          "type": "object"
+        },
+        "name": "switch_context"
+      }
+    ]
+  }
+}
