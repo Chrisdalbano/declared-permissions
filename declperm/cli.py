@@ -1,13 +1,15 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Command line: ``declperm audit`` and ``declperm stats``."""
+"""Command line: ``declperm audit``, ``declperm diff`` and ``declperm stats``."""
 
 from __future__ import annotations
 
 import argparse
 import json
 import sys
+from dataclasses import asdict
 
 from . import __version__
+from .diff import WIDER, diff_entries, diff_text
 from .loaders import load_path
 from .report import findings_json, findings_sarif, findings_text, stats, stats_text
 from .rules import ERROR, check_entries
@@ -43,15 +45,48 @@ def _parser() -> argparse.ArgumentParser:
         help="only report this rule (repeatable)",
     )
 
+    diff = sub.add_parser("diff", help="report declarations that got wider")
+    diff.add_argument("old", help="the snapshot to compare against")
+    diff.add_argument("new", help="the current file or folder")
+    diff.add_argument("--format", choices=("text", "json"), default="text")
+    diff.add_argument(
+        "--fail-on",
+        choices=("wider", "none"),
+        default="wider",
+        help="exit 1 when a declaration got wider [default: wider]",
+    )
+
     summary = sub.add_parser("stats", help="count what a set of entries declares")
     summary.add_argument("path")
     summary.add_argument("--format", choices=("text", "json"), default="text")
     return parser
 
 
+def _diff(args: argparse.Namespace) -> int:
+    sides = []
+    for root in (args.old, args.new):
+        entries, skipped = load_path(root)
+        for message in skipped:
+            print(f"skipped: {message}", file=sys.stderr)
+        # A file that cannot be read must not look like "nothing changed".
+        if skipped or not entries:
+            print(f"declperm: could not read all of {root}", file=sys.stderr)
+            return 2
+        sides.append(entries)
+    changes = diff_entries(*sides)
+    if args.format == "json":
+        print(json.dumps([asdict(c) for c in changes], indent=2))
+    else:
+        print(diff_text(changes))
+    wider = any(c.kind == WIDER for c in changes)
+    return 1 if wider and args.fail_on == "wider" else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     """Run the CLI. Returns the process exit code."""
     args = _parser().parse_args(argv)
+    if args.command == "diff":
+        return _diff(args)
     entries, skipped = load_path(args.path)
     for message in skipped:
         print(f"skipped: {message}", file=sys.stderr)

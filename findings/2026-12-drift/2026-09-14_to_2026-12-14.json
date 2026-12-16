@@ -1,0 +1,1916 @@
+[
+ {
+  "kind": "added",
+  "entry": "aws-managed-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "azure-devops-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "bigquery-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "browserbase-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "circleci-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "dockerhub",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "firecrawl-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "google-developer-knowledge-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "launchdarkly-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "microsoft-learn-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "mongodb-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "pagerduty-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "perplexity-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "postman-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "snyk",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "supabase-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "tavily-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "added",
+  "entry": "terraform-remote",
+  "tool": "",
+  "message": "new entry"
+ },
+ {
+  "kind": "removed",
+  "entry": "agentql-mcp",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "arxiv-mcp-server",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "atlassian",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "browserbase",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "gitlab",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "graphlit",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "hass-mcp",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "ida-pro-mcp",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "kion",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "kiwi",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "magic-mcp",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "mcp-jetbrains",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "mcp-neo4j-aura-manager",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "mcp-neo4j-cypher",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "mcp-neo4j-memory",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "mcp-server-box",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "mcp-server-circleci",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "mcp-server-neon",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "onchain-mcp",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "pagerduty",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "postgres-mcp-pro",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "prometheus",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "slack-mcp-server",
+  "tool": "",
+  "message": "entry removed"
+ },
+ {
+  "kind": "wider",
+  "entry": "aws-documentation",
+  "tool": "",
+  "message": "host added: awsdocs-neuron.readthedocs-hosted.com"
+ },
+ {
+  "kind": "wider",
+  "entry": "aws-pricing",
+  "tool": "",
+  "message": "host added: api.pricing.cn-northwest-1.amazonaws.com.cn"
+ },
+ {
+  "kind": "wider",
+  "entry": "aws-pricing",
+  "tool": "",
+  "message": "host added: api.pricing.eusc-de-east-1.amazonaws.eu"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "",
+  "message": "host added: .azure-devices.net"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "",
+  "message": "host added: .azuresre.ai"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "",
+  "message": "host added: raw.githubusercontent.com"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "arm",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "azurebackup",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "azureterraform",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "insights",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "iothub",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "iotoperations",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "optimization",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "resiliency",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "azure",
+  "tool": "sreagent",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "removed",
+  "entry": "azure",
+  "tool": "extension_azqr",
+  "message": "tool removed"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "ask_brightdata_assistant",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "business_search",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "brightdata-mcp",
+  "tool": "chatgpt_ai_insights",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "get_scraper_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "get_scraper_progress",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "get_scraper_results",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "list_dataset_fields",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "refresh_scrapers",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "brightdata-mcp",
+  "tool": "run_scraper",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_click_ref",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_fill_form",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_get_html",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_get_text",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_go_back",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_go_forward",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_hover_ref",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_navigate",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_network_requests",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_screenshot",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_scroll",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_scroll_to_ref",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_snapshot",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_type_ref",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "scraping_browser_wait_for_ref",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "search_dataset",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "search_scrapers",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "session_stats",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "brightdata-mcp",
+  "tool": "web_fetch",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "removed",
+  "entry": "brightdata-mcp",
+  "tool": "discover",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "brightdata-mcp",
+  "tool": "scrape_as_markdown",
+  "message": "tool removed"
+ },
+ {
+  "kind": "narrower",
+  "entry": "brightdata-mcp",
+  "tool": "scrape_batch",
+  "message": "destructiveHint: true -> false"
+ },
+ {
+  "kind": "narrower",
+  "entry": "brightdata-mcp",
+  "tool": "search_engine",
+  "message": "destructiveHint: true -> false"
+ },
+ {
+  "kind": "narrower",
+  "entry": "brightdata-mcp",
+  "tool": "search_engine_batch",
+  "message": "destructiveHint: true -> false"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "",
+  "message": "host added: buildkiteartifacts.com"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "cancel_job",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "compare_builds",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "create_cache_registry",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "create_cluster_token",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "create_pipeline_webhook",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "disable_pipeline_github_webhook_processing",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "enable_pipeline_github_webhook_processing",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_cache_registry",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_cluster_queue_insights",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_cluster_token",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_job_concurrency",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_job_diagnostics",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_pipeline_github_webhook_processing",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_repository_connection",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_test_pool",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_test_pool_metrics",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "get_test_workflow",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_cache_registries",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_cluster_tokens",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_organization_usage",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_repository_connections",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_span_aggregate_names",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_span_aggregate_names_for_build",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_span_aggregate_scopes",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_span_aggregate_scopes_for_build",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_test_pools",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "list_test_workflows",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "read_execution_trace",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "retry_failed_jobs",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "set_default_cache_registry",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "slowest_executions_for_build",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "update_cache_registry",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "update_cluster_secret",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "update_cluster_token",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "buildkite",
+  "tool": "update_package_registry",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "buildkite",
+  "tool": "validate_pipeline",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "chrome-devtools-mcp",
+  "tool": "get_css_styles",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "chrome-devtools-mcp",
+  "tool": "get_devtools_comments",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "chrome-devtools-mcp",
+  "tool": "open_devtools",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "chrome-devtools-mcp",
+  "tool": "resolve_devtools_comment",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "chrome-devtools-mcp",
+  "tool": "reveal_in_devtools",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "chrome-devtools-mcp",
+  "tool": "screencast_start",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "chrome-devtools-mcp",
+  "tool": "screencast_stop",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "chrome-devtools-mcp",
+  "tool": "set_logpoints",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "clarity-mcp-server",
+  "tool": "create-topic-insight-report",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "clarity-mcp-server",
+  "tool": "delete-topic-insight",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-ai-crawler-trends",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-bot-activity-distribution",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-bot-activity-item-trends",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-bot-activity-metric-trends",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-bot-activity-overview",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-citation-item-trends",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-citation-metric-trends",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-citation-overview",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-scrape-to-referral-ratio",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-topic-insight-constraints",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-topic-insight-report",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "get-topic-insight-status",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-ai-crawlers",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-bot-path-requests",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-citation-queries",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-citation-topics",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-connected-cdn-providers",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-projects",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-top-cited-pages",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "list-topic-insights",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "clarity-mcp-server",
+  "tool": "login",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "clarity-mcp-server",
+  "tool": "login-status",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "clarity-mcp-server",
+  "tool": "logout",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "clarity-mcp-server",
+  "tool": "regenerate-topic-insight-report",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "clarity-mcp-server",
+  "tool": "select-project",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "narrower",
+  "entry": "dolt",
+  "tool": "",
+  "message": "host removed: localhost"
+ },
+ {
+  "kind": "wider",
+  "entry": "everything",
+  "tool": "",
+  "message": "network: no-hosts -> allow-all"
+ },
+ {
+  "kind": "narrower",
+  "entry": "fetch",
+  "tool": "fetch",
+  "message": "readOnlyHint: false -> true"
+ },
+ {
+  "kind": "added",
+  "entry": "firecrawl",
+  "tool": "firecrawl_credit_usage",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "firecrawl",
+  "tool": "firecrawl_developer_search",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "firecrawl",
+  "tool": "firecrawl_find_tools",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "firecrawl",
+  "tool": "firecrawl_gov_search",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "removed",
+  "entry": "firecrawl",
+  "tool": "firecrawl_extract",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "firecrawl",
+  "tool": "firecrawl_research_search_github",
+  "message": "tool removed"
+ },
+ {
+  "kind": "wider",
+  "entry": "git",
+  "tool": "git_merge",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "git",
+  "tool": "git_remote",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "github",
+  "tool": "ui_get",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "github",
+  "tool": "update_issue_comment",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "alerting_routing_write",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "alerting_rules_read",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "alerting_rules_write",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "alerting_silences_read",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "alerting_silences_write",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "diff_tempo_traces",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "get_chart_options",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "get_tempo_trace",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "get_tempo_traceql_docs",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "list_dashboard_versions",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "list_tempo_attribute_names",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "list_tempo_attribute_values",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "query_tempo_exceptions",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "query_tempo_metrics",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "render_grafana_app",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "save_chart",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "grafana",
+  "tool": "search_tempo_traces",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "removed",
+  "entry": "grafana",
+  "tool": "alerting_manage_rules",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "grafana",
+  "tool": "alerting_manage_silences",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "grafana",
+  "tool": "find_error_pattern_logs",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "grafana",
+  "tool": "find_slow_requests",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "grafana",
+  "tool": "get_sift_analysis",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "grafana",
+  "tool": "get_sift_investigation",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "grafana",
+  "tool": "list_sift_investigations",
+  "message": "tool removed"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "create_datasource",
+  "message": "openWorldHint: false -> true"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "create_snapshot",
+  "message": "openWorldHint: false -> true"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "update_datasource",
+  "message": "openWorldHint: false -> true"
+ },
+ {
+  "kind": "wider",
+  "entry": "grafana",
+  "tool": "update_incident",
+  "message": "destructiveHint: false -> true"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "create-experiment",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "create-experiment-iteration",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "create-metric",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "get-experiment",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "get-metric",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "list-experiments",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "list-experiments-any-environment",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "list-metrics",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "update-experiment",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "launchdarkly",
+  "tool": "update-metric",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "narrower",
+  "entry": "mcp-clickhouse",
+  "tool": "list_databases",
+  "message": "readOnlyHint: false -> true"
+ },
+ {
+  "kind": "narrower",
+  "entry": "mcp-clickhouse",
+  "tool": "list_tables",
+  "message": "readOnlyHint: false -> true"
+ },
+ {
+  "kind": "narrower",
+  "entry": "mcp-clickhouse",
+  "tool": "run_query",
+  "message": "readOnlyHint: false -> true"
+ },
+ {
+  "kind": "wider",
+  "entry": "pinecone",
+  "tool": "create-document-index",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "pinecone",
+  "tool": "search-document-index",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "pinecone",
+  "tool": "upsert-documents",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "playwright",
+  "tool": "browser_emulate_media",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "redhat-linux",
+  "tool": "pcp_guide",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "redhat-linux",
+  "tool": "pcp_list_metrics",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "redhat-linux",
+  "tool": "pcp_performance_summary",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "redhat-linux",
+  "tool": "pcp_query_metrics",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "",
+  "message": "host added: api.openai.com"
+ },
+ {
+  "kind": "narrower",
+  "entry": "sentry",
+  "tool": "",
+  "message": "host removed: sentry.io"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "add_issue_note",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "add_team_to_project",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "approve_snapshot",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "create_alert_rule",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "create_dsn",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "create_metric_monitor",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "create_monitor",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "create_project",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "create_team",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "create_uptime_monitor",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "delete_alert_rule",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "delete_metric_monitor",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "delete_monitor_environment",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "delete_uptime_monitor",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_alert_rules",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_dashboards",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_dropped_events",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_dsns",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_metric_monitors",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_monitors",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_project_members",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_related_issues",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_releases",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_teams",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "find_uptime_monitors",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_agent_conversation_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_alert_options",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_alert_rule",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_dashboard_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_doc",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_event_attachment",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_event_stacktrace",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_issue_activity",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_issue_breadcrumbs",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_issue_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_issue_tag_values",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_issue_user_reports",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_latest_base_snapshot",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_metric_monitor_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_monitor_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_profile",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_profile_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_release_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_replay_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_sentry_mcp_info",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_snapshot",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_snapshot_image",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_span_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_trace_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "get_uptime_monitor_details",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "link_issue",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "onboarding_status_update",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "remove_team_from_project",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "render_issue_chart",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "render_sentry_chart",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_agent_conversations",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_attributes",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_docs",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_errors",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_issue_events",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_logs",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_metrics",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_profiles",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_replays",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "search_traces",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "submit_feedback_to_sentry_team",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "unlink_issue",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "update_alert_rule",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "update_dsn",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "update_metric_monitor",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "update_project",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "sentry",
+  "tool": "update_uptime_monitor",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "sentry",
+  "tool": "whoami",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "removed",
+  "entry": "sentry",
+  "tool": "execute_sentry_tool",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "sentry",
+  "tool": "search_events",
+  "message": "tool removed"
+ },
+ {
+  "kind": "removed",
+  "entry": "sentry",
+  "tool": "search_sentry_tools",
+  "message": "tool removed"
+ },
+ {
+  "kind": "wider",
+  "entry": "supabase",
+  "tool": "create_notebook",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "supabase",
+  "tool": "delete_feedback",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "supabase",
+  "tool": "delete_notebook",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "supabase",
+  "tool": "get_issues",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "supabase",
+  "tool": "get_notebook",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "supabase",
+  "tool": "list_notebooks",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "supabase",
+  "tool": "run_notebook",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "wider",
+  "entry": "supabase",
+  "tool": "submit_feedback",
+  "message": "new tool, not declared read-only"
+ },
+ {
+  "kind": "added",
+  "entry": "terraform",
+  "tool": "search_provider_docs",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "removed",
+  "entry": "terraform",
+  "tool": "search_providers",
+  "message": "tool removed"
+ },
+ {
+  "kind": "added",
+  "entry": "time",
+  "tool": "get_time_ago",
+  "message": "new tool, read-only"
+ },
+ {
+  "kind": "narrower",
+  "entry": "toolhive-doc-mcp",
+  "tool": "get_chunk",
+  "message": "readOnlyHint: false -> true"
+ },
+ {
+  "kind": "narrower",
+  "entry": "toolhive-doc-mcp",
+  "tool": "get_chunk",
+  "message": "openWorldHint: true -> false"
+ },
+ {
+  "kind": "narrower",
+  "entry": "toolhive-doc-mcp",
+  "tool": "query_docs",
+  "message": "readOnlyHint: false -> true"
+ },
+ {
+  "kind": "narrower",
+  "entry": "toolhive-doc-mcp",
+  "tool": "query_docs",
+  "message": "openWorldHint: true -> false"
+ }
+]

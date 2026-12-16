@@ -36,6 +36,7 @@ declperm audit path/to/server.json          # one entry
 declperm audit registries/toolhive/servers  # a whole catalog folder
 declperm audit tools.json --format sarif    # for code-scanning upload
 declperm stats registries/toolhive/servers  # counts only
+declperm diff old/server.json server.json   # what got wider since last time
 ```
 
 Example output:
@@ -47,6 +48,29 @@ error  NET001 toolhive/fetch - Outbound network access is declared as unrestrict
 ```
 
 Exit code is `1` when an `error` finding exists, `0` otherwise, and `2` when nothing could be read. Use `--fail-on review` to fail on any finding, or `--fail-on none` to only report. `--rule ID` limits the report to one rule and can be repeated.
+
+## Check for wider permissions in CI
+
+`declperm diff OLD NEW` compares two versions of the same file or folder. It exits with `1` when something got wider: a host or volume was added, the network was opened, a hint became less safe, or a new tool is not declared read-only. A hint that is left out counts as the MCP default, so deleting hints is also reported. Exit code `2` means a file could not be read.
+
+As a GitHub Action, for a repository that keeps its catalog entry or a saved `tools/list` response under version control:
+
+```yaml
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  permissions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: Chrisdalbano/declared-permissions@main  # pin a commit SHA
+        with:
+          path: tools.json
+          base-ref: ${{ github.event.pull_request.base.sha }}
+```
 
 ## Rules
 
@@ -71,6 +95,8 @@ Exit code is `1` when an `error` finding exists, `0` otherwise, and `2` when not
 ## What it found
 
 `findings/2026-12-catalogs/` is a dated run over two public catalogs, with the data files and the exact commits used.
+
+`findings/2026-12-drift/` follows one of those catalogs over six months. Between September and December 2026, 16 of the 88 entries present in both snapshots declared something wider than before.
 
 ## Develop
 

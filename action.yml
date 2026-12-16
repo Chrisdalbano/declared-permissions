@@ -1,0 +1,31 @@
+name: declperm diff
+description: Fail when an agent integration declares wider permissions than it did on the base branch
+inputs:
+  path:
+    description: Catalog entry, tools list, or a folder of catalog entries, relative to the repository root
+    required: true
+  base-ref:
+    description: Git commit to compare against. Needs a checkout with fetch-depth 0
+    required: true
+  fail-on:
+    description: wider or none
+    default: wider
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        TARGET: ${{ inputs.path }}
+        BASE: ${{ inputs.base-ref }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        PYTHONPATH: ${{ github.action_path }}
+      run: |
+        set -euo pipefail
+        old="$(mktemp -d)"
+        git rev-parse --verify --quiet "$BASE^{commit}" > /dev/null || {
+          echo "declperm: commit $BASE not found; use fetch-depth: 0" >&2; exit 2; }
+        if ! git cat-file -e "$BASE:$TARGET" 2> /dev/null; then
+          echo "declperm: $TARGET is new, nothing to compare"; exit 0
+        fi
+        git archive "$BASE" -- "$TARGET" | tar -x -C "$old"
+        python3 -m declperm diff "$old/$TARGET" "$TARGET" --fail-on "$FAIL_ON"
