@@ -1,5 +1,8 @@
 name: declperm diff
 description: Fail when an agent integration declares wider permissions than it did on the base branch
+branding:
+  icon: shield
+  color: green
 inputs:
   path:
     description: Catalog entry, tools list, or a folder of catalog entries, relative to the repository root

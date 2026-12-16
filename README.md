@@ -63,10 +63,10 @@ jobs:
   permissions:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
-      - uses: Chrisdalbano/declared-permissions@main  # pin a commit SHA
+      - uses: Chrisdalbano/declared-permissions@v0.2.0
         with:
           path: tools.json
           base-ref: ${{ github.event.pull_request.base.sha }}
