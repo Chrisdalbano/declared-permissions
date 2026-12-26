@@ -15,7 +15,7 @@ You need Python 3.10+ and Node. The first command asks your server for its tool 
 
 ```sh
 npx -y @modelcontextprotocol/inspector --cli npx -y @modelcontextprotocol/server-filesystem /tmp --method tools/list > tools.json
-pip install "git+https://github.com/Chrisdalbano/declared-permissions"
+pip install declperm
 declperm audit tools.json
 ```
 
@@ -35,9 +35,9 @@ The tools-list input is the protocol-neutral path. Anything that can print its t
 ## Install
 
 ```sh
-pip install "git+https://github.com/Chrisdalbano/declared-permissions"
+pip install declperm
 # Docker catalog files are YAML and need PyYAML:
-pip install "declperm[yaml] @ git+https://github.com/Chrisdalbano/declared-permissions"
+pip install "declperm[yaml]"
 ```
 
 Python 3.10 or newer. No required dependencies.
@@ -79,7 +79,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
-      - uses: Chrisdalbano/declared-permissions@v0.2.0
+      - uses: Chrisdalbano/declared-permissions@v0.2.1
         with:
           path: tools.json
           base-ref: ${{ github.event.pull_request.base.sha }}
