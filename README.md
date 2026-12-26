@@ -9,7 +9,20 @@ When a team connects an agent to a tool server, two declarations are usually all
 
 `declperm` reads those declarations and reports the ones that are unrestricted, missing or self-contradictory. It does not run the server and does not read its source. It answers a narrower question: is the declaration itself usable?
 
-It currently reads:
+## Try it on your server
+
+You need Python 3.10+ and Node. The first command asks your server for its tool list with the official MCP Inspector; replace the part after `--cli` with the command that starts your server.
+
+```sh
+npx -y @modelcontextprotocol/inspector --cli npx -y @modelcontextprotocol/server-filesystem /tmp --method tools/list > tools.json
+pip install "git+https://github.com/Chrisdalbano/declared-permissions"
+declperm audit tools.json
+```
+
+The filesystem server in this example comes back with `0 finding(s)`: all 14 of its tools publish hints. Commit `tools.json` and the [CI check](#check-for-wider-permissions-in-ci) will tell you when a later version declares something wider.
+
+## What it reads
+
 
 | Input | File | What is checked |
 |---|---|---|
@@ -104,6 +117,8 @@ jobs:
 pip install PyYAML   # the Docker catalog tests read YAML
 python -m unittest discover -s tests -v
 ```
+
+Found a wrong result, or a catalog format it should read? [Open an issue](https://github.com/Chrisdalbano/declared-permissions/issues).
 
 ## License
 

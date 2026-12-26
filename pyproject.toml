@@ -4,13 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "declperm"
-version = "0.2.0"
+version = "0.2.1"
 description = "Check what agent tool integrations declare about their own permissions"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Christian D'Albano" }]
+keywords = ["mcp", "model-context-protocol", "ai-agents", "permissions", "security", "ci"]
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Chrisdalbano/declared-permissions"
+Issues = "https://github.com/Chrisdalbano/declared-permissions/issues"
 
 [project.optional-dependencies]
 yaml = ["PyYAML>=6"]
