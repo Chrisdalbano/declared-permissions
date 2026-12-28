@@ -9,6 +9,7 @@ the rules only ever look at ``Entry`` and ``Tool``.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from typing import Any
 
 # Network declaration states.
 NET_ALLOW_ALL = "allow-all"  # the entry explicitly opens all outbound traffic
@@ -23,10 +24,12 @@ HINT_KEYS = ("readOnlyHint", "destructiveHint", "idempotentHint", "openWorldHint
 
 @dataclass
 class Tool:
-    """One callable tool and the behaviour hints published with it."""
+    """One callable tool, its behaviour hints and what it accepts."""
 
     name: str
     hints: dict[str, bool] = field(default_factory=dict)
+    input_schema: dict[str, Any] | None = None  # None when not published
+    description: str | None = None
 
     @property
     def has_hints(self) -> bool:

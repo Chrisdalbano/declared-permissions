@@ -64,9 +64,23 @@ Exit code is `1` when an `error` finding exists, `0` otherwise, and `2` when not
 
 ## Check for wider permissions in CI
 
-`declperm diff OLD NEW` compares two versions of the same file or folder. It exits with `1` when something got wider: a host or volume was added, the network was opened, a hint became less safe, or a new tool is not declared read-only. A hint that is left out counts as the MCP default, so deleting hints is also reported. Exit code `2` means a file could not be read.
+`declperm diff OLD NEW` compares two versions of the same file or folder. It exits with `1` when something got wider: a host or volume was added, the network was opened, a hint became less safe, a new tool is not declared read-only, or an existing tool accepts more than it did. A hint that is left out counts as the MCP default, so deleting hints is also reported. Exit code `2` means a file could not be read.
 
-As a GitHub Action, for a repository that keeps its catalog entry or a saved `tools/list` response under version control:
+### Tool inputs
+
+A tool can keep its name and its hints and still start accepting a new argument. `diff` compares the published input schemas and puts each change in one of three groups:
+
+| Group | Examples | Fails the check |
+|---|---|---|
+| `wider` | new argument, more types or values allowed, a limit raised or removed, unlisted arguments now accepted | yes |
+| `narrower` | argument removed, limit added, argument now required | no |
+| `review` | description changed, argument no longer required, pattern changed, or a change it cannot rank | no |
+
+Input comparison is new in 0.3.0. Until that version is on PyPI, install it with `pip install git+https://github.com/Chrisdalbano/declared-permissions`.
+
+### GitHub Action
+
+For a repository that keeps its catalog entry or a saved `tools/list` response under version control:
 
 ```yaml
 on: pull_request
@@ -103,6 +117,7 @@ jobs:
 - It checks declarations only. A tool that is honestly labelled destructive passes. A tool that lies consistently also passes. Comparing hints with the handler's source is a different job; see `LANDSCAPE.md` for tools that attempt it.
 - `HINT003` and `HINT004` match name prefixes. They are conservative on purpose and will miss tools with unusual names.
 - `NET001` does not judge whether unrestricted access is justified.
+- Input comparison covers the common parts of JSON Schema. Rules it does not know are reported as `review` when they change.
 - Remote (hosted) entries are not checked for network confinement, because a catalog cannot confine a server it does not run.
 
 ## What it found
@@ -110,6 +125,8 @@ jobs:
 `findings/2026-12-catalogs/` is a dated run over two public catalogs, with the data files and the exact commits used.
 
 `findings/2026-12-drift/` follows one of those catalogs over six months. Between September and December 2026, 16 of the 88 entries present in both snapshots declared something wider than before.
+
+`findings/2026-12-inputs/` repeats that comparison with tool inputs included: 22 of the 88 entries, and 58 existing tools that accept more than they did.
 
 ## Develop
 

@@ -14,9 +14,8 @@ from .model import (
     Entry,
     Tool,
 )
+from .schema import NARROWER, REVIEW, WIDER, compare, descriptions
 
-WIDER = "wider"
-NARROWER = "narrower"
 ADDED = "added"
 REMOVED = "removed"
 
@@ -112,6 +111,24 @@ def _tool_changes(old: Entry, new: Entry) -> list[Change]:
                         f"{key}: {str(was).lower()} -> {str(now).lower()}",
                     )
                 )
+        changes += _input_changes(new.name, before[name], after[name])
+    return changes
+
+
+def _input_changes(entry: str, old: Tool, new: Tool) -> list[Change]:
+    changes = []
+    if old.input_schema is not None and new.input_schema is not None:
+        for kind, message in compare(old.input_schema, new.input_schema):
+            changes.append(Change(kind, entry, new.name, message))
+        before = descriptions(old.input_schema)
+        after = descriptions(new.input_schema)
+        for path in sorted(before.keys() & after.keys()):
+            if before[path] != after[path]:
+                message = f"input {path}: description changed"
+                changes.append(Change(REVIEW, entry, new.name, message))
+    if None not in (old.description, new.description):
+        if old.description != new.description:
+            changes.append(Change(REVIEW, entry, new.name, "description changed"))
     return changes
 
 
@@ -141,5 +158,6 @@ def diff_text(changes: list[Change]) -> str:
         for c in changes
     ]
     wider = sum(1 for c in changes if c.kind == WIDER)
-    lines.append(f"{len(changes)} change(s), {wider} wider")
+    review = sum(1 for c in changes if c.kind == REVIEW)
+    lines.append(f"{len(changes)} change(s), {wider} wider, {review} to review")
     return "\n".join(lines)

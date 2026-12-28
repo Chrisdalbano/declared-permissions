@@ -1,0 +1,5852 @@
+[
+  {
+    "kind": "added",
+    "entry": "box-remote",
+    "tool": "",
+    "message": "new entry"
+  },
+  {
+    "kind": "added",
+    "entry": "clarity-mcp-server",
+    "tool": "",
+    "message": "new entry"
+  },
+  {
+    "kind": "added",
+    "entry": "okta",
+    "tool": "",
+    "message": "new entry"
+  },
+  {
+    "kind": "removed",
+    "entry": "aws-diagram",
+    "tool": "",
+    "message": "entry removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "excalidraw",
+    "tool": "",
+    "message": "entry removed"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "execute_sql",
+    "message": "input added: database"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "execute_sql",
+    "message": "input added: db_cluster_id"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "execute_sql",
+    "message": "input added: region_id"
+  },
+  {
+    "kind": "review",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "execute_sql",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_execution_plan",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_execution_plan",
+    "message": "input added: database"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_execution_plan",
+    "message": "input added: db_cluster_id"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_execution_plan",
+    "message": "input added: region_id"
+  },
+  {
+    "kind": "review",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_execution_plan",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_query_plan",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_query_plan",
+    "message": "input added: database"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_query_plan",
+    "message": "input added: db_cluster_id"
+  },
+  {
+    "kind": "wider",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_query_plan",
+    "message": "input added: region_id"
+  },
+  {
+    "kind": "review",
+    "entry": "adb-mysql-mcp-server",
+    "tool": "get_query_plan",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "",
+    "message": "host added: api.semanticscholar.org"
+  },
+  {
+    "kind": "added",
+    "entry": "arxiv-mcp-server",
+    "tool": "export_citations",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "get_paper_latex",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "get_paper_latex_section",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "arxiv-mcp-server",
+    "tool": "get_paper_outline",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "list_paper_latex_sections",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "arxiv-mcp-server",
+    "tool": "list_watches",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "arxiv-mcp-server",
+    "tool": "read_paper_section",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_paper_text",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "unwatch_topic",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "check_alerts",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "arxiv-mcp-server",
+    "tool": "citation_graph",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "citation_graph",
+    "message": "input added: max_citations"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "citation_graph",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "download_paper",
+    "message": "input added: force"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "download_paper",
+    "message": "input added: max_chars"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "download_paper",
+    "message": "input added: return_full_text"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "download_paper",
+    "message": "input added: start"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "download_paper",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "get_abstract",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "list_papers",
+    "message": "input added: compact"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "list_papers",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "read_paper",
+    "message": "input added: max_chars"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "read_paper",
+    "message": "input added: return_full_text"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "read_paper",
+    "message": "input added: start"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "read_paper",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "arxiv-mcp-server",
+    "tool": "reindex",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "arxiv-mcp-server",
+    "tool": "reindex",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input added: abstract_mode"
+  },
+  {
+    "kind": "wider",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input added: start"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input categories: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input date_from: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input date_to: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input max_results: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input query: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "input sort_by: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "search_papers",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "arxiv-mcp-server",
+    "tool": "semantic_search",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "arxiv-mcp-server",
+    "tool": "semantic_search",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "semantic_search",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "arxiv-mcp-server",
+    "tool": "watch_topic",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "arxiv-mcp-server",
+    "tool": "watch_topic",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "watch_topic",
+    "message": "input categories: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "arxiv-mcp-server",
+    "tool": "watch_topic",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "aws-api",
+    "tool": "",
+    "message": "host added: api-mcp.global.api.aws"
+  },
+  {
+    "kind": "review",
+    "entry": "aws-api",
+    "tool": "call_aws",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "aws-api",
+    "tool": "suggest_aws_commands",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "aws-documentation",
+    "tool": "",
+    "message": "host added: api.contentrecs.docs.aws.com"
+  },
+  {
+    "kind": "wider",
+    "entry": "aws-documentation",
+    "tool": "",
+    "message": "host added: proxy.search.docs.aws.com"
+  },
+  {
+    "kind": "wider",
+    "entry": "aws-documentation",
+    "tool": "search_table",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "aws-documentation",
+    "tool": "read_documentation",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "aws-documentation",
+    "tool": "read_sections",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "aws-documentation",
+    "tool": "recommend",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "aws-documentation",
+    "tool": "search_documentation",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "aws-pricing",
+    "tool": "",
+    "message": "host added: api.pricing.ap-south-1.amazonaws.com"
+  },
+  {
+    "kind": "wider",
+    "entry": "aws-pricing",
+    "tool": "generate_cost_report",
+    "message": "readOnlyHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "brightdata-mcp",
+    "tool": "",
+    "message": "host added: brd.superproxy.io"
+  },
+  {
+    "kind": "added",
+    "entry": "brightdata-mcp",
+    "tool": "discover",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "brightdata-mcp",
+    "tool": "search_engine",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_annotation",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_cluster_secret",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_pipeline_schedule",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "get_agent",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "get_build_failure_summary",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "get_cluster_secret",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "get_job",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "get_pipeline_schedule",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "get_step_upload",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_agents",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_cluster_secrets",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_jobs",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_pipeline_schedules",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_skills",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_step_uploads",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_test_suites_for_pipeline",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_tests",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "list_tests_for_build",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "load_skill",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline_schedule",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "buildkite",
+    "tool": "wait_for_build",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "access_token",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "cancel_build",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "narrower",
+    "entry": "buildkite",
+    "tool": "create_build",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_build",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_cluster",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_cluster_queue",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "narrower",
+    "entry": "buildkite",
+    "tool": "create_pipeline",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_pipeline",
+    "message": "input added: teams"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "create_pipeline",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "current_user",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "input added: artifact_id"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "input added: build_number"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "input added: job_id"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "input added: org_slug"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "input added: pipeline_slug"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "narrower",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "input removed: url"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "get_artifact",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_build",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "narrower",
+    "entry": "buildkite",
+    "tool": "get_build",
+    "message": "input removed: detail_level"
+  },
+  {
+    "kind": "narrower",
+    "entry": "buildkite",
+    "tool": "get_build",
+    "message": "input removed: include_agent"
+  },
+  {
+    "kind": "narrower",
+    "entry": "buildkite",
+    "tool": "get_build",
+    "message": "input removed: job_state"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "get_build",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_build_test_engine_runs",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_cluster",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_cluster_queue",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_failed_executions",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "get_failed_executions",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_job_env",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_pipeline",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "get_pipeline",
+    "message": "input detail_level: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_test",
+    "message": "input added: max_timestamp"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_test",
+    "message": "input added: min_timestamp"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_test",
+    "message": "input added: period"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_test",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "get_test",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "get_test_run",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_annotations",
+    "message": "input added: job_id"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_annotations",
+    "message": "input added: scope"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_annotations",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_annotations",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_annotations",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_artifacts_for_build",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_artifacts_for_build",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_artifacts_for_build",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_artifacts_for_job",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_artifacts_for_job",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_artifacts_for_job",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_builds",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "narrower",
+    "entry": "buildkite",
+    "tool": "list_builds",
+    "message": "input removed: detail_level"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_builds",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_builds",
+    "message": "input pipeline_slug: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_builds",
+    "message": "input state: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_builds",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_cluster_queues",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_cluster_queues",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_clusters",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_clusters",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_pipelines",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_pipelines",
+    "message": "input detail_level: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_pipelines",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "list_test_runs",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "list_test_runs",
+    "message": "input per_page: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "pause_cluster_queue_dispatch",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "read_logs",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "rebuild_build",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "resume_cluster_queue_dispatch",
+    "message": "destructiveHint: false -> true"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "resume_cluster_queue_dispatch",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "retry_job",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "search_logs",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "tail_logs",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "unblock_job",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster",
+    "message": "destructiveHint: false -> true"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster",
+    "message": "input color: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster",
+    "message": "input default_queue_id: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster",
+    "message": "input description: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster",
+    "message": "input emoji: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster",
+    "message": "input name: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster_queue",
+    "message": "destructiveHint: false -> true"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster_queue",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster_queue",
+    "message": "input description: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_cluster_queue",
+    "message": "input retry_agent_affinity: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input cancel_running_branch_builds: type boolean -> boolean|null"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input cluster_id: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input configuration: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input default_branch: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input description: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input name: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input repository_url: type string -> null|string"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input skip_queued_branch_builds: type boolean -> boolean|null"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input configuration: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "buildkite",
+    "tool": "update_pipeline",
+    "message": "input repository_url: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "buildkite",
+    "tool": "user_token_organization",
+    "message": "input added: telemetry"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "take_heapsnapshot",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "removed",
+    "entry": "chrome-devtools-mcp",
+    "tool": "take_memory_snapshot",
+    "message": "tool removed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "click",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "drag",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "emulate",
+    "message": "input added: extraHttpHeaders"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "emulate",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "emulate",
+    "message": "input geolocation: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "emulate",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "evaluate_script",
+    "message": "input added: filePath"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "evaluate_script",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "evaluate_script",
+    "message": "input added: waitForStableDom"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "evaluate_script",
+    "message": "input function: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "evaluate_script",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "fill",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "fill",
+    "message": "input value: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "fill_form",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "fill_form",
+    "message": "input elements[].value: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "fill_form",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "get_console_message",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "get_network_request",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "handle_dialog",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "hover",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "lighthouse_audit",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "lighthouse_audit",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "list_console_messages",
+    "message": "input added: includeStackTraces"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "list_console_messages",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "list_console_messages",
+    "message": "input added: serviceWorkerId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "list_console_messages",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "list_network_requests",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "list_network_requests",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "navigate_page",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "navigate_page",
+    "message": "input handleBeforeUnload: value added: \"dismiss\""
+  },
+  {
+    "kind": "narrower",
+    "entry": "chrome-devtools-mcp",
+    "tool": "navigate_page",
+    "message": "input handleBeforeUnload: value removed: \"decline\""
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "performance_analyze_insight",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "performance_start_trace",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "performance_start_trace",
+    "message": "input reload: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "performance_start_trace",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "performance_stop_trace",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "performance_stop_trace",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "press_key",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "resize_page",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "resize_page",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "take_screenshot",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "take_snapshot",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "review",
+    "entry": "chrome-devtools-mcp",
+    "tool": "take_snapshot",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "type_text",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "upload_file",
+    "message": "input added: filePaths"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "upload_file",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "narrower",
+    "entry": "chrome-devtools-mcp",
+    "tool": "upload_file",
+    "message": "input removed: filePath"
+  },
+  {
+    "kind": "wider",
+    "entry": "chrome-devtools-mcp",
+    "tool": "wait_for",
+    "message": "input added: pageId"
+  },
+  {
+    "kind": "narrower",
+    "entry": "context7",
+    "tool": "query-docs",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "review",
+    "entry": "context7",
+    "tool": "query-docs",
+    "message": "input query: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "context7",
+    "tool": "query-docs",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "context7",
+    "tool": "resolve-library-id",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "review",
+    "entry": "context7",
+    "tool": "resolve-library-id",
+    "message": "input query: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "dolt",
+    "tool": "dolt_reset_hard",
+    "message": "input revision: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "dolt",
+    "tool": "dolt_reset_hard",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "dolt",
+    "tool": "dolt_reset_soft",
+    "message": "input revision: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "dolt",
+    "tool": "dolt_reset_soft",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "dolt",
+    "tool": "move_dolt_branch",
+    "message": "input added: working_branch"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "echo",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "echo",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "echo",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-annotated-message",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-annotated-message",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-annotated-message",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-env",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-env",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-env",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-resource-links",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-resource-links",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-resource-links",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-resource-reference",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-resource-reference",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-resource-reference",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-structured-content",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-structured-content",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-structured-content",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-sum",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-sum",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-sum",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-tiny-image",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-tiny-image",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "get-tiny-image",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "gzip-file-as-resource",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "simulate-research-query",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "simulate-research-query",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "toggle-simulated-logging",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "toggle-simulated-logging",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "toggle-subscriber-updates",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "toggle-subscriber-updates",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "trigger-long-running-operation",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "trigger-long-running-operation",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "everything",
+    "tool": "trigger-long-running-operation",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_feedback",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_check",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_checks",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_create",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_delete",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_get",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_list",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_run",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_monitor_update",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_parse",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_research_inspect_paper",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_research_read_paper",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_research_related_papers",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_research_search_github",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "firecrawl",
+    "tool": "firecrawl_research_search_papers",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search_feedback",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "removed",
+    "entry": "firecrawl",
+    "tool": "firecrawl_browser_create",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "firecrawl",
+    "tool": "firecrawl_browser_delete",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "firecrawl",
+    "tool": "firecrawl_browser_execute",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "firecrawl",
+    "tool": "firecrawl_browser_list",
+    "message": "tool removed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_agent",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_agent_status",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_agent_status",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_agent_status",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_check_crawl_status",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_check_crawl_status",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_check_crawl_status",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_crawl",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_crawl",
+    "message": "input added: scrapeOptions.lockdown"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_crawl",
+    "message": "input added: scrapeOptions.redactPII"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_crawl",
+    "message": "input scrapeOptions.formats[]: value added: \"audio\""
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_crawl",
+    "message": "input added: scrapeOptions.queryOptions.mode"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_extract",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_extract",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "input added: scrapeOptions"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "input added: url"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "input code: minLength 1 added"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "input prompt: minLength 1 added"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "input scrapeId: minLength 1 added"
+  },
+  {
+    "kind": "review",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "input scrapeId: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_interact_stop",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_map",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_map",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_scrape",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_scrape",
+    "message": "input added: lockdown"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_scrape",
+    "message": "input added: redactPII"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_scrape",
+    "message": "input formats[]: value added: \"audio\""
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_scrape",
+    "message": "input added: queryOptions.mode"
+  },
+  {
+    "kind": "review",
+    "entry": "firecrawl",
+    "tool": "firecrawl_scrape",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "input added: excludeDomains"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "input added: includeDomains"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "input added: scrapeOptions.lockdown"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "input added: scrapeOptions.redactPII"
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "input scrapeOptions.formats[]: value added: \"audio\""
+  },
+  {
+    "kind": "wider",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "input added: scrapeOptions.queryOptions.mode"
+  },
+  {
+    "kind": "review",
+    "entry": "firecrawl",
+    "tool": "firecrawl_search",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_add",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_add",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_branch",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_branch",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_branch",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_checkout",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_checkout",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_commit",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_commit",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_create_branch",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_create_branch",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff_staged",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff_staged",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff_staged",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff_unstaged",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff_unstaged",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_diff_unstaged",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_log",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_log",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_log",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_reset",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_show",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_show",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_show",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_status",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_status",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "git",
+    "tool": "git_status",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "added",
+    "entry": "github",
+    "tool": "list_issue_fields",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "github",
+    "tool": "list_repository_collaborators",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "github",
+    "tool": "search_commits",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_comment_to_pending_review",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_comment_to_pending_review",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input added: comment_id"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input added: reaction"
+  },
+  {
+    "kind": "narrower",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input body: minLength 1 added"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input body: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input body: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "input issue_number: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_issue_comment",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input added: reaction"
+  },
+  {
+    "kind": "narrower",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input commentId: minimum 1 added"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input body: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input pullNumber: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input body: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input commentId: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "input pullNumber: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "add_reply_to_pull_request_comment",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "assign_copilot_to_issue",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "assign_copilot_to_issue",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "assign_copilot_to_issue",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_branch",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_branch",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "create_or_update_file",
+    "message": "input added: allow_symlink_write"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_or_update_file",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_or_update_file",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_or_update_file",
+    "message": "input content: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_or_update_file",
+    "message": "input sha: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_or_update_file",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "create_pull_request",
+    "message": "input added: reviewers"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_pull_request",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_pull_request",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "create_repository",
+    "message": "input private: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "delete_file",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "delete_file",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "fork_repository",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "fork_repository",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "get_commit",
+    "message": "input added: detail"
+  },
+  {
+    "kind": "narrower",
+    "entry": "github",
+    "tool": "get_commit",
+    "message": "input removed: include_diff"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_commit",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_commit",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "get_file_contents",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_file_contents",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_file_contents",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_label",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_label",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_latest_release",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_latest_release",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_release_by_tag",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_release_by_tag",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_tag",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "get_tag",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "issue_read",
+    "message": "input method: value added: \"get_parent\""
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "issue_read",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "issue_read",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "issue_read",
+    "message": "input method: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input added: issue_fields"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input added: parent_issue_number"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input added: parent_owner"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input added: parent_repo"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input type: type string -> null|string"
+  },
+  {
+    "kind": "narrower",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input type: minLength 1 added"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input duplicate_of: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "issue_write",
+    "message": "input type: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_branches",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_branches",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "list_commits",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_commits",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_commits",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "list_issue_types",
+    "message": "input added: repo"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_issue_types",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_issue_types",
+    "message": "input owner: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_issue_types",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "list_issues",
+    "message": "input added: field_filters"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "list_issues",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_issues",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_issues",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_issues",
+    "message": "input after: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "list_pull_requests",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_pull_requests",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_pull_requests",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "list_releases",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_releases",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_releases",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_tags",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "list_tags",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "merge_pull_request",
+    "message": "input added: expectedHeadSha"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "merge_pull_request",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "merge_pull_request",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "pull_request_read",
+    "message": "input added: after"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "pull_request_read",
+    "message": "input method: value added: \"get_commits\""
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "pull_request_read",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "pull_request_read",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "pull_request_read",
+    "message": "input method: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "pull_request_review_write",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "pull_request_review_write",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "push_files",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "push_files",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "request_copilot_review",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "request_copilot_review",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "search_code",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "search_code",
+    "message": "input query: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "search_issues",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "search_issues",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "search_issues",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "search_issues",
+    "message": "input query: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "search_issues",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "github",
+    "tool": "search_pull_requests",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "search_pull_requests",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "search_pull_requests",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "sub_issue_write",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "sub_issue_write",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "sub_issue_write",
+    "message": "input method: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "update_pull_request",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "update_pull_request",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "update_pull_request",
+    "message": "input reviewers: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "update_pull_request_branch",
+    "message": "input owner: x-mcp-header changed"
+  },
+  {
+    "kind": "review",
+    "entry": "github",
+    "tool": "update_pull_request_branch",
+    "message": "input repo: x-mcp-header changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "gitlab",
+    "tool": "",
+    "message": "host added: gitlab.com"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "add_card",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "add_view",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_dashboard_config",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_entities_by_area",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_history_range",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_statistics",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_statistics_range",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "list_dashboard_backups",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "list_dashboards",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "list_view_sections",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "move_card",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "remove_card",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "remove_view",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "restore_dashboard",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "set_dashboard_config",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "update_card",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "update_view",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "hass-mcp",
+    "tool": "call_service_tool",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_error_log",
+    "message": "input added: integration"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_error_log",
+    "message": "input added: level"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_error_log",
+    "message": "input added: lines"
+  },
+  {
+    "kind": "wider",
+    "entry": "hass-mcp",
+    "tool": "get_error_log",
+    "message": "input added: search_term"
+  },
+  {
+    "kind": "review",
+    "entry": "hass-mcp",
+    "tool": "get_error_log",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input added: account_number"
+  },
+  {
+    "kind": "wider",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input added: account_type_ids"
+  },
+  {
+    "kind": "narrower",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input removed: account_type"
+  },
+  {
+    "kind": "narrower",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input removed: label"
+  },
+  {
+    "kind": "narrower",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input removed: label_id"
+  },
+  {
+    "kind": "narrower",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input removed: label_key"
+  },
+  {
+    "kind": "narrower",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input removed: label_value"
+  },
+  {
+    "kind": "review",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input alias: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "input name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "kion",
+    "tool": "get_accounts",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "launchdarkly",
+    "tool": "get-audit-log-entries",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "magic-mcp",
+    "tool": "",
+    "message": "host added: api.svgl.app"
+  },
+  {
+    "kind": "wider",
+    "entry": "magic-mcp",
+    "tool": "",
+    "message": "host added: magic.21st.dev"
+  },
+  {
+    "kind": "wider",
+    "entry": "mcp-clickhouse",
+    "tool": "run_query",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "removed",
+    "entry": "mcp-clickhouse",
+    "tool": "run_select_query",
+    "message": "tool removed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "mcp-clickhouse",
+    "tool": "list_tables",
+    "message": "input page_size: exclusiveMinimum 0 added"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-clickhouse",
+    "tool": "list_tables",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "mcp-neo4j-aura-manager",
+    "tool": "",
+    "message": "host removed: console.neo4j.io"
+  },
+  {
+    "kind": "wider",
+    "entry": "mcp-redfish",
+    "tool": "list_discovered_servers",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-redfish",
+    "tool": "list_servers",
+    "message": "description changed"
+  },
+  {
+    "kind": "removed",
+    "entry": "mcp-server-circleci",
+    "tool": "analyze_diff",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "mcp-server-circleci",
+    "tool": "create_prompt_template",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "mcp-server-circleci",
+    "tool": "recommend_prompt_template_tests",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "mcp-server-circleci",
+    "tool": "run_evaluation_tests",
+    "message": "tool removed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "config_helper",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "download_usage_api_data",
+    "message": "input params.outputDir: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "download_usage_api_data",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "find_flaky_tests",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "find_underused_resource_classes",
+    "message": "input params.csvFilePath: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "find_underused_resource_classes",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "mcp-server-circleci",
+    "tool": "get_build_failure_logs",
+    "message": "input added: params.outputDir"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "get_build_failure_logs",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "get_job_test_results",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "get_latest_pipeline_status",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "list_artifacts",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "list_component_versions",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "list_followed_projects",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "rerun_workflow",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "run_pipeline",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "mcp-server-circleci",
+    "tool": "run_rollback_pipeline",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "add_observations",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "add_observations",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "create_entities",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "create_entities",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "create_relations",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "create_relations",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "delete_entities",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "delete_observations",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "delete_relations",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "open_nodes",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "open_nodes",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "open_nodes",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "read_graph",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "read_graph",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "read_graph",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "search_nodes",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "search_nodes",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "memory",
+    "tool": "search_nodes",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "added",
+    "entry": "notion",
+    "tool": "API-retrieve-page-markdown",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-update-page-markdown",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-create-a-comment",
+    "message": "input parent: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-create-a-comment",
+    "message": "input rich_text[]: accepts another shape"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-create-a-data-source",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-create-a-data-source",
+    "message": "input parent: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-create-a-data-source",
+    "message": "input properties: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-create-a-data-source",
+    "message": "input title[]: accepts another shape"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-delete-a-block",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-get-block-children",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-get-self",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-get-user",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-get-users",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-list-data-source-templates",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-move-page",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "review",
+    "entry": "notion",
+    "tool": "API-move-page",
+    "message": "input parent: accepted shapes changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-patch-block-children",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "review",
+    "entry": "notion",
+    "tool": "API-patch-block-children",
+    "message": "input children[]: accepted shapes changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-patch-page",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-patch-page",
+    "message": "input cover: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-patch-page",
+    "message": "input icon: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-patch-page",
+    "message": "input properties: accepts another shape"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-post-page",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-post-page",
+    "message": "input children[]: accepts another shape"
+  },
+  {
+    "kind": "review",
+    "entry": "notion",
+    "tool": "API-post-page",
+    "message": "input parent: accepted shapes changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-post-page",
+    "message": "input properties: accepts another shape"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-post-search",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-post-search",
+    "message": "input filter: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-post-search",
+    "message": "input sort: accepts another shape"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-query-data-source",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-query-data-source",
+    "message": "input filter: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-query-data-source",
+    "message": "input filter_properties[]: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-query-data-source",
+    "message": "input sorts[]: accepts another shape"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-retrieve-a-block",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-retrieve-a-comment",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-retrieve-a-data-source",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-retrieve-a-database",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-retrieve-a-page",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-retrieve-a-page-property",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-update-a-block",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-update-a-block",
+    "message": "input type: accepts another shape"
+  },
+  {
+    "kind": "narrower",
+    "entry": "notion",
+    "tool": "API-update-a-data-source",
+    "message": "input removed: Notion-Version"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-update-a-data-source",
+    "message": "input description[]: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-update-a-data-source",
+    "message": "input properties: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "notion",
+    "tool": "API-update-a-data-source",
+    "message": "input title[]: accepts another shape"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_schedule_v3_custom_shifts",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_schedule_v3_overrides",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_schedule_v3_rotation",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_schedule_v3_rotation_event",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_user",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_webhook_subscription",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "delete_schedule_v3",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "delete_schedule_v3_custom_shift",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "delete_schedule_v3_override",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "delete_schedule_v3_rotation",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "delete_schedule_v3_rotation_event",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "delete_webhook_subscription",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_business_service_dependencies",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_extension_schema",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_incident_metrics_all",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_incident_metrics_by_service",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_incident_metrics_by_team",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_responder_load_metrics",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_responder_metrics",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_schedule_v3_custom_shift",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_schedule_v3_override",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_schedule_v3_rotation",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_schedule_v3_rotation_event",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_technical_service_dependencies",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "get_webhook_subscription",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_business_services",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_extension_schemas",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_priorities",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_schedule_v3_custom_shifts",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_schedule_v3_overrides",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_schedule_v3_rotation_events",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_schedule_v3_rotations",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "pagerduty",
+    "tool": "list_webhook_subscriptions",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "update_schedule_v3_custom_shift",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "update_schedule_v3_override",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "update_schedule_v3_rotation_event",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "update_webhook_subscription",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "add_responders",
+    "message": "input removed: request.requester_id"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "add_responders",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_incident",
+    "message": "input added: incident"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "create_incident",
+    "message": "input removed: create_model"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_schedule",
+    "message": "input added: schedule_data"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "create_schedule",
+    "message": "input removed: create_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "create_schedule",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_schedule_override",
+    "message": "input added: override_request.overrides[].user_id"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "create_schedule_override",
+    "message": "input removed: override_request.overrides[].user"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "create_schedule_override",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_service",
+    "message": "input added: service_data.service.status"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "create_service",
+    "message": "input service_data.service.escalation_policy.summary: type string -> null|string"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "create_service",
+    "message": "input service_data.service.escalation_policy.summary: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "create_service",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "delete_alert_grouping_setting",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "delete_team",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "get_incident",
+    "message": "input added: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "get_incident",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "get_past_incidents",
+    "message": "input query_model.limit: type integer|null -> integer"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "get_past_incidents",
+    "message": "input query_model.total: type boolean|null -> boolean"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "get_past_incidents",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "get_schedule",
+    "message": "input added: kind"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "get_schedule",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_alert_grouping_settings",
+    "message": "input added: after"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_alert_grouping_settings",
+    "message": "input added: before"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_alert_grouping_settings",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_alert_grouping_settings",
+    "message": "input added: service_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_alert_grouping_settings",
+    "message": "input added: total"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_alert_grouping_settings",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_alert_grouping_settings",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_alerts_from_incident",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_alerts_from_incident",
+    "message": "input added: offset"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_alerts_from_incident",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_alerts_from_incident",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input added: integration_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input added: offset"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input added: since"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input added: team_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input added: total"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input added: until"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_change_events",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_escalation_policies",
+    "message": "input added: include"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_escalation_policies",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_escalation_policies",
+    "message": "input added: query"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_escalation_policies",
+    "message": "input added: team_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_escalation_policies",
+    "message": "input added: user_ids"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_escalation_policies",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_escalation_policies",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_event_orchestrations",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_event_orchestrations",
+    "message": "input added: offset"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_event_orchestrations",
+    "message": "input added: sort_by"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_event_orchestrations",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_event_orchestrations",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incident_workflows",
+    "message": "input added: include"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incident_workflows",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incident_workflows",
+    "message": "input added: query"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_incident_workflows",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_incident_workflows",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input added: priorities"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input added: request_scope"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input added: since"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input added: statuses"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input added: until"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input added: urgencies"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_incidents",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_log_entries",
+    "message": "input query_model: type object -> null|object"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_log_entries",
+    "message": "input added: query_model.include"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_log_entries",
+    "message": "input added: query_model.is_overview"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_log_entries",
+    "message": "input added: query_model.team_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_log_entries",
+    "message": "input added: query_model.time_zone"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_log_entries",
+    "message": "input added: query_model.total"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_log_entries",
+    "message": "input query_model: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: earliest"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: escalation_policy_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: schedule_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: service_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: since"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: time_zone"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: until"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input added: user_ids"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_oncalls",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_schedules",
+    "message": "input added: enrich"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_schedules",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input added: integration_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input added: offset"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input added: since"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input added: team_ids"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input added: total"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input added: until"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_service_change_events",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_services",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_services",
+    "message": "input added: query"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_services",
+    "message": "input added: teams_ids"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_services",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_services",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_status_page_impacts",
+    "message": "input query_model: type object -> null|object"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_status_page_impacts",
+    "message": "input query_model: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_status_page_post_updates",
+    "message": "input query_model: type object -> null|object"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_status_page_post_updates",
+    "message": "input query_model: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_status_page_severities",
+    "message": "input query_model: type object -> null|object"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_status_page_severities",
+    "message": "input query_model: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_status_page_statuses",
+    "message": "input query_model: type object -> null|object"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_status_page_statuses",
+    "message": "input query_model: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_status_pages",
+    "message": "input query_model: type object -> null|object"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_status_pages",
+    "message": "input query_model: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_teams",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_teams",
+    "message": "input added: query"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_teams",
+    "message": "input added: scope"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_teams",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_teams",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_users",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_users",
+    "message": "input added: query"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "list_users",
+    "message": "input added: teams_ids"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "list_users",
+    "message": "input removed: query_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "list_users",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "manage_incidents",
+    "message": "description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "remove_team_member",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "update_schedule",
+    "message": "input added: schedule_data"
+  },
+  {
+    "kind": "narrower",
+    "entry": "pagerduty",
+    "tool": "update_schedule",
+    "message": "input removed: update_model"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "update_schedule",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "update_service",
+    "message": "input added: service_data.service.status"
+  },
+  {
+    "kind": "wider",
+    "entry": "pagerduty",
+    "tool": "update_service",
+    "message": "input service_data.service.escalation_policy.summary: type string -> null|string"
+  },
+  {
+    "kind": "review",
+    "entry": "pagerduty",
+    "tool": "update_service",
+    "message": "input service_data.service.escalation_policy.summary: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_ask",
+    "message": "input search_context_size: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_ask",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_reason",
+    "message": "input removed: strip_thinking"
+  },
+  {
+    "kind": "review",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_reason",
+    "message": "input search_context_size: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_reason",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_research",
+    "message": "input removed: reasoning_effort"
+  },
+  {
+    "kind": "narrower",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_research",
+    "message": "input removed: strip_thinking"
+  },
+  {
+    "kind": "review",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_research",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_search",
+    "message": "input added: search_domain_filter"
+  },
+  {
+    "kind": "wider",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_search",
+    "message": "input added: search_recency_filter"
+  },
+  {
+    "kind": "review",
+    "entry": "perplexity-ask",
+    "tool": "perplexity_search",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_drop",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "playwright",
+    "tool": "browser_find",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "playwright",
+    "tool": "browser_network_request",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_run_code_unsafe",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "removed",
+    "entry": "playwright",
+    "tool": "browser_run_code",
+    "message": "tool removed"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_click",
+    "message": "input added: target"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_click",
+    "message": "input removed: ref"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_drag",
+    "message": "input added: endTarget"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_drag",
+    "message": "input added: startTarget"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_drag",
+    "message": "input removed: endRef"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_drag",
+    "message": "input removed: startRef"
+  },
+  {
+    "kind": "review",
+    "entry": "playwright",
+    "tool": "browser_drag",
+    "message": "input endElement: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "playwright",
+    "tool": "browser_drag",
+    "message": "input startElement: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_evaluate",
+    "message": "input added: target"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_evaluate",
+    "message": "input removed: ref"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_fill_form",
+    "message": "input added: fields[].element"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_fill_form",
+    "message": "input added: fields[].target"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_fill_form",
+    "message": "input removed: fields[].ref"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_fill_form",
+    "message": "input removed: fields[].selector"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_hover",
+    "message": "input added: target"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_hover",
+    "message": "input removed: ref"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_network_requests",
+    "message": "input removed: requestBody"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_network_requests",
+    "message": "input removed: requestHeaders"
+  },
+  {
+    "kind": "review",
+    "entry": "playwright",
+    "tool": "browser_network_requests",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_select_option",
+    "message": "input added: target"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_select_option",
+    "message": "input removed: ref"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_snapshot",
+    "message": "input added: boxes"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_snapshot",
+    "message": "input added: target"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_tabs",
+    "message": "input added: url"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input added: scale"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input added: target"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input removed: ref"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input type: value added: \"webp\""
+  },
+  {
+    "kind": "review",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input type: no longer required"
+  },
+  {
+    "kind": "review",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input element: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input filename: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "playwright",
+    "tool": "browser_take_screenshot",
+    "message": "input type: description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "playwright",
+    "tool": "browser_type",
+    "message": "input added: target"
+  },
+  {
+    "kind": "narrower",
+    "entry": "playwright",
+    "tool": "browser_type",
+    "message": "input removed: ref"
+  },
+  {
+    "kind": "wider",
+    "entry": "prometheus",
+    "tool": "get_targets",
+    "message": "input added: limit"
+  },
+  {
+    "kind": "wider",
+    "entry": "prometheus",
+    "tool": "get_targets",
+    "message": "input added: offset"
+  },
+  {
+    "kind": "wider",
+    "entry": "prometheus",
+    "tool": "get_targets",
+    "message": "input added: scrape_pool"
+  },
+  {
+    "kind": "wider",
+    "entry": "prometheus",
+    "tool": "get_targets",
+    "message": "input added: state"
+  },
+  {
+    "kind": "review",
+    "entry": "prometheus",
+    "tool": "get_targets",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "redhat-linux",
+    "tool": "get_journal_logs",
+    "message": "input added: first_lines"
+  },
+  {
+    "kind": "wider",
+    "entry": "redhat-linux",
+    "tool": "get_journal_logs",
+    "message": "input added: last_lines"
+  },
+  {
+    "kind": "narrower",
+    "entry": "redhat-linux",
+    "tool": "get_journal_logs",
+    "message": "input removed: lines"
+  },
+  {
+    "kind": "wider",
+    "entry": "redhat-linux",
+    "tool": "read_log_file",
+    "message": "input added: first_lines"
+  },
+  {
+    "kind": "wider",
+    "entry": "redhat-linux",
+    "tool": "read_log_file",
+    "message": "input added: last_lines"
+  },
+  {
+    "kind": "narrower",
+    "entry": "redhat-linux",
+    "tool": "read_log_file",
+    "message": "input removed: lines"
+  },
+  {
+    "kind": "wider",
+    "entry": "redis",
+    "tool": "psubscribe",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "redis",
+    "tool": "read_messages",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "redis",
+    "tool": "xack",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "redis",
+    "tool": "xgroup_create",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "redis",
+    "tool": "xgroup_destroy",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "redis",
+    "tool": "xreadgroup",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "redis",
+    "tool": "subscribe",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "redis",
+    "tool": "unsubscribe",
+    "message": "input added: subscription_id"
+  },
+  {
+    "kind": "narrower",
+    "entry": "redis",
+    "tool": "unsubscribe",
+    "message": "input removed: channel"
+  },
+  {
+    "kind": "review",
+    "entry": "redis",
+    "tool": "unsubscribe",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "execute_sentry_tool",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "sentry",
+    "tool": "search_sentry_tools",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "create_dsn",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "create_project",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "create_team",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "find_dsns",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "find_releases",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "find_teams",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "get_doc",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "get_event_attachment",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "get_issue_tag_values",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "get_profile_details",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "get_replay_details",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "search_docs",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "search_issue_events",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "update_project",
+    "message": "tool removed"
+  },
+  {
+    "kind": "removed",
+    "entry": "sentry",
+    "tool": "whoami",
+    "message": "tool removed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "analyze_issue_with_seer",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "find_organizations",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "find_projects",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "find_projects",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "input resourceType: value added: \"ai_conversation\""
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "input resourceType: value added: \"monitor\""
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "input resourceType: value added: \"snapshot\""
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "input resourceType: value removed: \"breadcrumbs\""
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "input resourceId: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "input resourceType: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "get_sentry_resource",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input added: dataset"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input added: environment"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input added: fields"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input added: period"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input added: query"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input added: sort"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input removed: naturalLanguageQuery"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input includeExplanation: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "input limit: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "search_events",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "input added: period"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "input added: query"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "input added: sort"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "input removed: naturalLanguageQuery"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "input includeExplanation: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "input limit: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "search_issues",
+    "message": "description changed"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input added: ignoreCount"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input added: ignoreDurationMinutes"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input added: ignoreMode"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input added: ignoreUserCount"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input added: ignoreUserWindowMinutes"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input added: ignoreWindowMinutes"
+  },
+  {
+    "kind": "wider",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input added: reason"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "input assignedTo: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "sentry",
+    "tool": "update_issue",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sequentialthinking",
+    "tool": "sequentialthinking",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sequentialthinking",
+    "tool": "sequentialthinking",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "sequentialthinking",
+    "tool": "sequentialthinking",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "review",
+    "entry": "sequentialthinking",
+    "tool": "sequentialthinking",
+    "message": "input nextThoughtNeeded: no longer required"
+  },
+  {
+    "kind": "wider",
+    "entry": "slack-mcp-server",
+    "tool": "",
+    "message": "host added: slack.com"
+  },
+  {
+    "kind": "wider",
+    "entry": "stripe",
+    "tool": "",
+    "message": "host added: mcp.stripe.com"
+  },
+  {
+    "kind": "narrower",
+    "entry": "stripe",
+    "tool": "",
+    "message": "host removed: api.stripe.com"
+  },
+  {
+    "kind": "narrower",
+    "entry": "stripe",
+    "tool": "",
+    "message": "host removed: docs.stripe.com"
+  },
+  {
+    "kind": "added",
+    "entry": "supabase",
+    "tool": "query_logs",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "removed",
+    "entry": "supabase",
+    "tool": "get_logs",
+    "message": "tool removed"
+  },
+  {
+    "kind": "wider",
+    "entry": "terraform",
+    "tool": "add_team_member",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "terraform",
+    "tool": "create_project",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "terraform",
+    "tool": "create_team",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "get_project",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "get_run_comments",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "get_sentinel_mock",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "get_state_version",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "get_team",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "wider",
+    "entry": "terraform",
+    "tool": "grant_team_access",
+    "message": "new tool, not declared read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "list_state_versions",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "list_teams",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "added",
+    "entry": "terraform",
+    "tool": "whoami",
+    "message": "new tool, read-only"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "create_run",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "create_workspace",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "create_workspace_tags",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "get_private_module_details",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "get_private_provider_details",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "terraform",
+    "tool": "get_stack_details",
+    "message": "input removed: terraform_org_name"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "get_token_permissions",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "get_workspace_details",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "list_runs",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "list_stacks",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "list_terraform_projects",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "list_variable_sets",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "list_workspace_policy_sets",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "list_workspace_variables",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "list_workspaces",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "search_private_modules",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "search_private_providers",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "review",
+    "entry": "terraform",
+    "tool": "update_workspace",
+    "message": "input terraform_org_name: description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "time",
+    "tool": "convert_time",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "time",
+    "tool": "convert_time",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "time",
+    "tool": "convert_time",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "time",
+    "tool": "get_current_time",
+    "message": "readOnlyHint: false -> true"
+  },
+  {
+    "kind": "narrower",
+    "entry": "time",
+    "tool": "get_current_time",
+    "message": "destructiveHint: true -> false"
+  },
+  {
+    "kind": "narrower",
+    "entry": "time",
+    "tool": "get_current_time",
+    "message": "openWorldHint: true -> false"
+  },
+  {
+    "kind": "review",
+    "entry": "time",
+    "tool": "get_current_time",
+    "message": "description changed"
+  },
+  {
+    "kind": "narrower",
+    "entry": "toolhive-doc-mcp",
+    "tool": "",
+    "message": "network: undeclared -> no-hosts"
+  }
+]

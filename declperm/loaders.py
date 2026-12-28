@@ -50,7 +50,16 @@ def _tools_from(raw: Any) -> list[Tool]:
                 for key in HINT_KEYS
                 if isinstance(annotations.get(key), bool)
             }
-        tools.append(Tool(name=item["name"], hints=hints))
+        schema = item.get("inputSchema")
+        text = item.get("description")
+        tools.append(
+            Tool(
+                name=item["name"],
+                hints=hints,
+                input_schema=schema if isinstance(schema, dict) else None,
+                description=text if isinstance(text, str) else None,
+            )
+        )
     return tools
 
 
